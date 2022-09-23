@@ -16,7 +16,7 @@ Consult our own Metadata Catalogue for either of the following tables.
 
 The cleaned ISARIC datasets are provided by SurgicalInformatics, see link below.
 
-  *  [[ISARIC Research Clean table|ISARIC_Research_clean_table]] (the main data table)
+  *  [[ISARIC Research Clean table|isaric_resstud_clean_table]] (the main data table)
   *  [[ISARIC Research Oneline table|ISARIC_Research_oneline_table]] (amalgamation of topline and outcome)
   *  [[ISARIC Research Outcome table|ISARIC_Research_outcome_table]] (one of the last rows per-patient)
   *  [[ISARIC Research Surv table|ISARIC_Research_surv_table]] 
