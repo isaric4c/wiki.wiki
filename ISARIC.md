@@ -20,7 +20,7 @@ The cleaned ISARIC datasets are provided by SurgicalInformatics, see link below.
   *  [[ISARIC Research Oneline table|isaric_resstud_oneline_table]] (amalgamation of topline and outcome)
   *  [[ISARIC Research Outcome table|isaric_resstud_outcome_table]] (one of the last rows per-patient)
   *  [[ISARIC Research Surv table|isaric_resstud_surv_table]] 
-  *  [[ISARIC Research Topline table|ISARIC_Research_topline_table]] (the first row per-patient)
+  *  [[ISARIC Research Topline table|isaric_resstud_topline_table]] (the first row per-patient)
   *  [[ISARIC Research Treatment table|ISARIC_Research_treatment_table]] 
 
 Web references:
