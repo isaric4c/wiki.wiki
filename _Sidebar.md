@@ -55,7 +55,7 @@ Contents
 <li>[[ISARIC Research Outcome table|isaric_resstud_outcome_table]]</li>
 <li>[[ISARIC Research Surv table|isaric_resstud_surv_table]]</li>
 <li>[[ISARIC Research Topline table|isaric_resstud_topline_table]]</li>
-<li>[[ISARIC Research Treatment table|ISARIC_Research_treatment_table]]</li>
+<li>[[ISARIC Research Treatment table|isaric_resstud_treatment_table]]</li>
 </ul>
 </details> 
 </li>
