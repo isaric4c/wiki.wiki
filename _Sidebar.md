@@ -387,7 +387,7 @@ Contents
 <details open>
 <summary>Table Definitions</summary>
 <ul>
-<li>[[COG UK VOC|COGUK_VOC_main_table]]</li>
+<li>[[COG UK VOC|nhsd_coguk_voc_table]]</li>
 </details> 
 </ul>
 
