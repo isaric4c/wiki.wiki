@@ -223,7 +223,7 @@ Contents
 <details open>
 <summary>Table Definitions</summary>
 <ul>
-<li>[[AE main table|AE_main_table]]</li>
+<li>[[AE main table|nhsd_ae_table]]</li>
 </details> 
 </ul>
 
