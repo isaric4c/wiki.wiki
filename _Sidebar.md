@@ -406,7 +406,7 @@ Contents
 <details open>
 <summary>Table Definitions</summary>
 <ul>
-<li>[[SGTF main table|SGTF_main_table]]</li>
+<li>[[SGTF main table|sgtf_table]]</li>
 </details> 
 </ul>
 
