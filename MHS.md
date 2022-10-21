@@ -9,12 +9,12 @@ This information standard is published under section 250 of the Health and Socia
 
 Consult our own Metadata Catalogue for either of the following tables:
 
-  *  [[MHS GP data table|MHS_GP_table]] 
-  *  [[NHS Accommodation status table|MHS_AccomStatus_table]]
-  *  [[MHS Employment status table|MHS_EmpStatus_table]]
-  *  [[MHS Patient Indicators table|MHS_PatInd_table]]
-  *  [[MHS Mental Health Care Coordinator table|MHS_MHCareCoord_table]]
-  *  [[MHS Disability type table|MHS_DisabilityType_table]]
+  *  [[MHS GP data table|nhsd_mhs002gp_table]] 
+  *  [[NHS Accommodation status table|nhsd_mhs003accommstatus_table]]
+  *  [[MHS Employment status table|nhsd_mhs004empstatus_table]]
+  *  [[MHS Patient Indicators table|nhsd_mhs005patind_table]]
+  *  [[MHS Mental Health Care Coordinator table|nhsd_mhs006mhcarecoord_table]]
+  *  [[MHS Disability type table|nhsd_mhs007disabilitytype_table]]
 
 Web references:
 
