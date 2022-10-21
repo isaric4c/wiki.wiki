@@ -2,7 +2,7 @@
 
 The General Practice Extraction Service (GPES) collects information for a wide range of purposes, including providing GP payments. It works with the Calculating Quality Reporting Service (CQRS) and GP clinical systems as part of the GP Collections service.
 
-Consult our own Metadata Catalogue for the [[GPES|GPES_GDPPR_main_table]] main table.
+Consult our own Metadata Catalogue for the [[GPES|nhsd_gpes_table]] main table.
 
 Web references:
 
