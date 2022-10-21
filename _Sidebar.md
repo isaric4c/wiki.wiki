@@ -303,11 +303,11 @@ Contents
 <details open>
 <summary>Table Definitions</summary>
 <ul>
-<li>[[NDA Core data table|NDA_Core_table]]</li>
-<li>[[NDA BMI data table|NDA_BMI_table]]</li>
-<li>[[NDA Chol data table|NDA_Chol_table]]</li>
-<li>[[NDA Drugs data table|NDA_Drugs_table]]</li>
-<li>[[NDA Hba1c data table|NDA_Hba1c_table]] </li>
+<li>[[NDA Core data table|nhsd_nda_core_table]]</li>
+<li>[[NDA BMI data table|nhsd_nda_bmi_table]]</li>
+<li>[[NDA Chol data table|nhsd_nda_chol_table]]</li>
+<li>[[NDA Drugs data table|nhsd_nda_drugs_table]]</li>
+<li>[[NDA Hba1c data table|nhsd_nda_hba1c_table]] </li>
 </details> 
 </ul>
 
