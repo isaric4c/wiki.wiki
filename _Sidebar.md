@@ -184,7 +184,7 @@ Contents
 <details open>
 <summary>Table Definitions</summary>
 <ul>
-<li>[[HES APC main table|HES_APC_main_table]]</li>
+<li>[[HES APC main table|nhsd_apc_table]]</li>
 </details> 
 </ul>
 
