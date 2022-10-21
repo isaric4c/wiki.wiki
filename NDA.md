@@ -23,11 +23,11 @@ Diabetes UK manages Quality Improvement Collaboratives (QIC) which set local aim
 
 Consult our own Metadata Catalogue for either of the following tables:
 
-  *  [[NDA Core data table|NDA_Core_table]] 
-  *  [[NDA BMI data table|NDA_BMI_table]] 
-  *  [[NDA Chol data table|NDA_Chol_table]] 
-  *  [[NDA Drugs data table|NDA_Drugs_table]] 
-  *  [[NDA Hba1c data table|NDA_Hba1c_table]] 
+  *  [[NDA Core data table|nhsd_nda_core_table]] 
+  *  [[NDA BMI data table|nhsd_nda_bmi_table]] 
+  *  [[NDA Chol data table|nhsd_nda_chol_table]] 
+  *  [[NDA Drugs data table|nhsd_nda_drugs_table]] 
+  *  [[NDA Hba1c data table|nhsd_nda_hba1c_table]] 
 
 
 
