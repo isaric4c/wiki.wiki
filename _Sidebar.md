@@ -278,12 +278,12 @@ Contents
 <details open>
 <summary>Table Definitions</summary>
 <ul>
-<li>[[MHS GP data table|MHS_GP_table]]</li>
-<li>[[NHS Accommodation status table|MHS_AccomStatus_table]]</li>
-<li>[[MHS Employment status table|MHS_EmpStatus_table]]</li>
-<li>[[MHS Patient Ind table|MHS_PatInd_table]]</li>
-<li>[[MHS MH Care Coord table|MHS_MHCareCoord_table]]</li>
-<li>[[MHS Disability type table|MHS_DisabilityType_table]]</li>
+<li>[[MHS GP data table|nhsd_mhs002gp_table]]</li>
+<li>[[NHS Accommodation status table|nhsd_mhs003accommstatus_table]]</li>
+<li>[[MHS Employment status table|nhsd_mhs004empstatus_table]]</li>
+<li>[[MHS Patient Ind table|nhsd_mhs005patind_table]]</li>
+<li>[[MHS MH Care Coord table|nhsd_mhs006mhcarecoord_table]]</li>
+<li>[[MHS Disability type table|nhsd_mhs007disabilitytype_table]]</li>
 </details> 
 </ul>
 
