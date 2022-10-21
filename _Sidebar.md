@@ -259,7 +259,7 @@ Contents
 <details open>
 <summary>Table Definitions</summary>
 <ul>
-<li>[[ECDS main table|ECDS_main_table]]</li>
+<li>[[ECDS main table|nhsd_ecds_table]]</li>
 </details> 
 </ul>
 
