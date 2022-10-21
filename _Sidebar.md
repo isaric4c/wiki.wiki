@@ -325,7 +325,7 @@ Contents
 <details open>
 <summary>Table Definitions</summary>
 <ul>
-<li>[[SGSS|SGSS_main_table]]</li>
+<li>[[SGSS|nhsd_sgss_table]]</li>
 </details> 
 </ul>
 
