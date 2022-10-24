@@ -22,8 +22,7 @@ The Medicines and Healthcare products Regulatory Agency (MHRA) manages the licen
 
 Consult our own Metadata Catalogue for either of the following tables:
 
-  *  [[Vaccination status table 1|nhsd_vacc_status_table]]
-  *  [[Vaccination status table 2|vacc_status_table]]
+  *  [[Vaccination status table|nhsd_vacc_status_table]]
   *  [[Vaccination adverse reactions table|vacc_ar_table]]
 
 Web references:
