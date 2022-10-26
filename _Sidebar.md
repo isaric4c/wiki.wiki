@@ -329,7 +329,23 @@ Contents
 </details> 
 </ul>
 
-
+<details open>
+<summary>[[GDPPR|GDPPR]]</summary>
+<ul>
+<li>
+<details open>
+<summary>Additional Fields</summary>
+<ul>
+</ul>
+</details> 
+</li>
+<li>
+<details open>
+<summary>Table Definitions</summary>
+<ul>
+<li>[[GDPPR|nhsd_gdppr_table]]</li>
+</details> 
+</ul>
 
 <details open>
 <summary>[[VACCINATION|VACCINATION]]</summary>
