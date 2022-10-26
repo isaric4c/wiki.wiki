@@ -203,9 +203,14 @@ Contents
 <summary>Table Definitions</summary>
 <ul>
 <li>[[IAPT main table|IAPT_main_table]]</li>
-<li>[[IAPT appointment table|nhsd_iapt_appointment_pseudo_table]]</li>
-<li>[[IAPT assessments table|nhsd_iapt_assessments_pseudo_table]]</li>
-<li>[[IAPT disability table|nhsd_iapt_disability_table]]</li>
+<li>[[IAPT Appointment table|nhsd_iapt_appointment_pseudo_table]]</li>
+<li>[[IAPT Assessments table|nhsd_iapt_assessments_pseudo_table]]</li>
+<li>[[IAPT Disability table|nhsd_iapt_disability_table]]</li>
+<li>[[IAPT Header table|nhsd_iapt_header_table]]</li>
+<li>[[IAPT Person table|nhsd_iapt_person_table]]</li>
+<li>[[IAPT Referral table|nhsd_iapt_referral_pseudo_table]]</li>
+<li>[[IAPT Treatments table|nhsd_iapt_treatments_pseudo_table]]</li>
+<li>[[IAPT Waiting times table|nhsd_iapt_waitingtimes_pseudo_table]]</li>
 </details> 
 </ul>
 
