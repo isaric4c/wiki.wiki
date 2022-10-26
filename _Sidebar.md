@@ -166,7 +166,7 @@ Contents
 <details open>
 <summary>Table Definitions</summary>
 <ul>
-<li>[[GPES GDPPR main table|nhsd_gpes_table]]</li>
+<li>[[GPES main table|nhsd_gpes_table]]</li>
 </details> 
 </ul>
 
