@@ -19,6 +19,7 @@ Studies included in this wiki include:
 <summary>[[ISARIC|ISARIC]]</summary> International Severe Acute Respiratory Infection Consortium
 <summary>[[PHOSP|PHOSP]]</summary> Post-hospitalisation COVID-19 study
 <summary>[[GPES|GPES]]</summary> General Practice Data for Planning and Research from the GP Extraction Service (NHS Digital)
+<summary>[[GDPPR|GDPPR]]</summary> GPES Data for Pandemic Planning and Research [GDPPR] (NHS Digital)
 <summary>[[APC|APC]]</summary> Admitted Patient Care Hospital Episode Statistics / Secondary User Services (NHS Digital)
 <summary>[[IAPT|IAPT]]</summary> Improving Access to Psychological Therapies (NHS Digital)
 <summary>[[AE|AE]]</summary> Accident and Emergency Admissions (NHS Digital)
