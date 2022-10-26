@@ -283,12 +283,36 @@ Contents
 <details open>
 <summary>Table Definitions</summary>
 <ul>
+<li>[[MHS Master Patient Index table|nhsd_mhs001mpi_table]]</li>
 <li>[[MHS GP data table|nhsd_mhs002gp_table]]</li>
 <li>[[NHS Accommodation status table|nhsd_mhs003accommstatus_table]]</li>
 <li>[[MHS Employment status table|nhsd_mhs004empstatus_table]]</li>
 <li>[[MHS Patient Ind table|nhsd_mhs005patind_table]]</li>
 <li>[[MHS MH Care Coord table|nhsd_mhs006mhcarecoord_table]]</li>
 <li>[[MHS Disability type table|nhsd_mhs007disabilitytype_table]]</li>
+<li>[[MHS Care plan type table|nhsd_mhs008careplantype_table]]</li>
+<li>[[MHS Care plan arrangement table|nhsd_mhs009careplanagreement_table]]</li>
+<li>[[MHS Assistive technology to support disability type table|nhsd_mhs010asstechtosupportdistyp_table]]</li>
+<li>[[MHS Social and Personal Circumstances table|nhsd_mhs011socpercircumstances_table]]</li>
+<li>[[MHS Overseas Visitor Charging Category table|nhsd_mhs012overseasvisitorchargcat_table]]</li>
+<li>[[MHS Service or Team Referral table|nhsd_mhs101referral_table]]</li>
+<li>[[MHS Service or Team Type Referred To table|nhsd_mhs102servicetypereferredto_table]]</li>
+<li>[[MHS Other Reason for Referral table|nhsd_mhs103otherreasonreferral_table]]</li>
+<li>[[MHS Referral to Treatment table|nhsd_mhs104rtt_table]]</li>
+<li>[[MHS Onward Referral table|nhsd_mhs105onwardreferral_table]]</li>
+<li>[[MHS Discharge Plan Agreement table|nhsd_mhs106dischargeplanagreement_table]]</li>
+<li>[[MHS Care Contact table|nhsd_mhs201carecontact_table]]</li>
+<li>[[MHS Care Activity table|nhsd_mhs202careactivity_table]]</li>
+<li>[[MHS Other in Attendance table|nhsd_mhs203otherattend_table]]</li>
+<li>[[MHS Indirect Activity table|nhsd_mhs204indirectactivity_table]]</li>
+<li>[[MHS Medical History (Previous Diagnosis) table|nhsd_mhs601medhistprevdiag_table]]</li>
+<li>[[MHS Provisional Diagnosis table|nhsd_mhs603provdiag_table]]</li>
+<li>[[MHS Primary Diagnosis table|nhsd_mhs604primdiag_table]]</li>
+<li>[[MHS Secondary Diagnosis table|nhsd_mhs605secdiag_table]]</li>
+<li>[[MHS Coded Scored Assessment (Referral) table|nhsd_mhs606codedscoreassessmentrefer_table]]</li>
+<li>[[MHS Coded Scored Assessment (Care Activity) table|nhsd_mhs607codedscoreassessmentact_table]]</li>
+<li>[[MHS Care Programme Approach (CPA) Care Episode table|nhsd_mhs701cpacareepisode_table]]</li>
+<li>[[MHS Care Programme Approach (CPA) Review table|nhsd_mhs702cpareview_table]]</li>
 </details> 
 </ul>
 
