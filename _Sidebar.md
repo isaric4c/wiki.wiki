@@ -346,7 +346,7 @@ Contents
 <summary>Table Definitions</summary>
 <ul>
 <li>[[Vaccination status table|nhsd_vacc_status_table]]</li>
-<li>[[Vaccination adverse reactions table|vacc_ar_table]]</li>
+<li>[[Vaccination adverse reactions table|nhsd_vacc_ar_table]]</li>
 </details> 
 </ul>
 
