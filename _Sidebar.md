@@ -410,6 +410,24 @@ Contents
 </ul>
 
 <details open>
+<summary>[[CIVIL_REG_DEATHS|CIVIL_REG_DEATHS]]</summary>
+<ul>
+<li>
+<details open>
+<summary>Additional Fields</summary>
+<ul>
+</ul>
+</details> 
+</li>
+<li>
+<details open>
+<summary>Table Definitions</summary>
+<ul>
+<li>[[CIVIL_REG_DEATHS main table|nhsd_civ_reg_deaths_table]]</li>
+</details> 
+</ul>
+
+<details open>
 <summary>[[Test_IGNORE|Test_IGNORE]]</summary>
 <ul>
 <li>
