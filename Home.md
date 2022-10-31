@@ -31,6 +31,7 @@ Studies included in this wiki include:
 <summary>[[VACCINATION|VACCINATION]]</summary> COVID-19 Vaccinations (NHS Digital)
 <summary>[[COG_UK|COG_UK]]</summary> COVID-19 Genomics UK Consortium
 <summary>[[COG_UK_VOC|COG_UK_VOC]]</summary> Variant of Concern (COVID-19 Genomics UK Consortium)
+<summary>[[CHESS|CHESS]]</summary> COVID-19 Hospitalisation in England Surveillance System (PHE, NHS Digital)
 <summary>[[SGTF|SGTF]]</summary> S-Gene Target Failure
 <summary>[[CIVIL_REG_DEATHS|CIVIL_REG_DEATHS]]</summary> Details of all registered deaths in England and Wales (NHS Digital)
 <summary>[[Test_IGNORE|Test_IGNORE]]</summary>
