@@ -490,6 +490,24 @@ Contents
 </ul>
 
 <details open>
+<summary>[[PILLAR2|PILLAR2]]</summary>
+<ul>
+<li>
+<details open>
+<summary>Additional Fields</summary>
+<ul>
+</ul>
+</details> 
+</li>
+<li>
+<details open>
+<summary>Table Definitions</summary>
+<ul>
+<li>[[PILLAR2 main table|nhsd_pillar2_table]]</li>
+</details> 
+</ul>
+
+<details open>
 <summary>[[Test_IGNORE|Test_IGNORE]]</summary>
 <ul>
 <li>
