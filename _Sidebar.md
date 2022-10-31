@@ -435,6 +435,23 @@ Contents
 </details> 
 </ul>
 
+<details open>
+<summary>[[CHESS|CHESS]]</summary>
+<ul>
+<li>
+<details open>
+<summary>Additional Fields</summary>
+<ul>
+</ul>
+</details> 
+</li>
+<li>
+<details open>
+<summary>Table Definitions</summary>
+<ul>
+<li>[[CHESS main table|nhsd_chess_table]]</li>
+</details> 
+</ul>
 
 <details open>
 <summary>[[SGTF|SGTF]]</summary>
