@@ -246,7 +246,7 @@ Contents
 <details open>
 <summary>Table Definitions</summary>
 <ul>
-<li>[[NIMS main table|isaric_nhsd_nims_table]]</li>
+<li>[[NIMS main table|nhsd_nims_table]]</li>
 </details> 
 </ul>
 
