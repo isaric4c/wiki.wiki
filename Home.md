@@ -21,18 +21,18 @@ Studies included in this wiki include:
 <summary>[[APC|APC]]</summary> Admitted Patient Care Hospital Episode Statistics / Secondary User Services (NHS Digital)
 <summary>[[CHESS|CHESS]]</summary> COVID-19 Hospitalisation in England Surveillance System (PHE, NHS Digital)
 <summary>[[CIVIL_REG_DEATHS|CIVIL_REG_DEATHS]]</summary> Details of all registered deaths in England and Wales (NHS Digital)
-<summary>[[COG_UK|COG_UK]]</summary> COVID-19 Genomics UK Consortium
-<summary>[[COG_UK_VOC|COG_UK_VOC]]</summary> Variant of Concern (COVID-19 Genomics UK Consortium)
+<summary>[[COG_UK|COG_UK]]</summary> COVID-19 Genomics UK Consortium (NHS Digital)
+<summary>[[COG_UK_VOC|COG_UK_VOC]]</summary> Variant of Concern (COVID-19 Genomics UK Consortium) (NHS Digital)
 <summary>[[ECDS|ECDS]]</summary> Emergency Care Data Set (NHS Digital)
 <summary>[[GDPPR|GDPPR]]</summary> GPES Data for Pandemic Planning and Research [GDPPR] (NHS Digital)
 <summary>[[GPES|GPES]]</summary> General Practice Data for Planning and Research from the GP Extraction Service (NHS Digital)
 <summary>[[IAPT|IAPT]]</summary> Improving Access to Psychological Therapies (NHS Digital)
-<summary>[[ISARIC|ISARIC]]</summary> International Severe Acute Respiratory Infection Consortium
+<summary>[[ISARIC|ISARIC]]</summary> International Severe Acute Respiratory Infection Consortium (Research Study)
 <summary>[[MHS|MHS]]</summary> Mental Health Services (NHS Digital)
 <summary>[[NDA|NDA]]</summary> National Diabetes Audit (NHS Digital)
 <summary>[[NIMS|NIMS]]</summary> National Immunisation Management Service (NHS Digital)
-<summary>[[PHOSP|PHOSP]]</summary> Post-hospitalisation COVID-19 study
-<summary>[[PILLAR2|PILLAR2]]</summary> Post-hospitalisation COVID-19 study
+<summary>[[PHOSP|PHOSP]]</summary> Post-hospitalisation COVID-19 study (Research Study)
+<summary>[[PILLAR2|PILLAR2]]</summary> UK Non-hospital Antigen Testing Results (NHS Digital)
 <summary>[[SGSS|SGSS]]</summary> Second Generation Surveillance System for COVID-19 (NHS Digital)
 <summary>[[SGTF|SGTF]]</summary> S-Gene Target Failure
 <summary>[[VACCINATION|VACCINATION]]</summary> COVID-19 Vaccinations (NHS Digital)
