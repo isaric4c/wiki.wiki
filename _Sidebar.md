@@ -50,12 +50,12 @@ Contents
 <details open>
 <summary>Cleaned ISARIC Datasets</summary>
 <ul>
-<li>[[ISARIC Research Clean table|isaric_resstud_clean_table]]</li>
-<li>[[ISARIC Research Oneline table|isaric_resstud_oneline_table]]</li>
-<li>[[ISARIC Research Outcome table|isaric_resstud_outcome_table]]</li>
-<li>[[ISARIC Research Surv table|isaric_resstud_surv_table]]</li>
-<li>[[ISARIC Research Topline table|isaric_resstud_topline_table]]</li>
-<li>[[ISARIC Research Treatment table|isaric_resstud_treatment_table]]</li>
+<li>[[ISARIC Research Clean table|ISARIC_Research_clean_table]]</li>
+<li>[[ISARIC Research Oneline table|ISARIC_Research_oneline_table]]</li>
+<li>[[ISARIC Research Outcome table|ISARIC_Research_outcome_table]]</li>
+<li>[[ISARIC Research Surv table|ISARIC_Research_surv_table]]</li>
+<li>[[ISARIC Research Topline table|ISARIC_Research_topline_table]]</li>
+<li>[[ISARIC Research Treatment table|ISARIC_Research_treatment_table]]</li>
 </ul>
 </details> 
 </li>
