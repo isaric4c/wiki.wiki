@@ -10,11 +10,19 @@ https://github.com/SurgicalInformatics/cocin_ccp#covid19-clinical-information-ne
 
 The above repository also contains information on the structural metadata, for example, explanations of the various forms and events that compose the data are found here. Users of this wiki are encouraged to read through this additional repository to gain further insight into the data.
 
-**Research studies**
+# Meaning of variables
 
-Consult our own Metadata Catalogue for either of the following tables.
+Consult the Case Report Form Definitions (see the Sidebar on the right).
 
-The cleaned ISARIC datasets are provided by SurgicalInformatics, see link below.
+Consult the documents: 
+
+[Variables added by REDCap](https://github.com/isaric4c/wiki/wiki/ISARIC-Variables-Added-By-REDCap)
+and
+[Variables added during cleaning](https://github.com/isaric4c/wiki/wiki/ISARIC-Variables-Added-During-Cleaning)
+
+The cleaned ISARIC datasets are provided by [Surgical Informatics](https://github.com/SurgicalInformatics), see link below.
+
+To see the exact names of the variables in the database consult our own Metadata Catalogue for the following tables:
 
   *  [[ISARIC Research Clean table|isaric_resstud_clean_table]] (the main data table)
   *  [[ISARIC Research Oneline table|isaric_resstud_oneline_table]] (amalgamation of topline and outcome)
@@ -23,7 +31,7 @@ The cleaned ISARIC datasets are provided by SurgicalInformatics, see link below.
   *  [[ISARIC Research Topline table|isaric_resstud_topline_table]] (the first row per-patient)
   *  [[ISARIC Research Treatment table|isaric_resstud_treatment_table]] 
 
-Web references:
+# Web references
 
 *  [ISARIC4C (Comprehensive Clinical Characterisation Collaboration)](https://isaric4c.net/)
 
